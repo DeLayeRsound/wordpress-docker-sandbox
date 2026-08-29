@@ -1,0 +1,38 @@
+.env
+.env.*
+!.env.example
+
+# wp-content is a host-mounted development/runtime workspace. Keep only its placeholder.
+/wp-content/*
+!/wp-content/.gitkeep
+
+# Client backups and database exports can contain sensitive data.
+backups/updraft/*
+!backups/updraft/.gitkeep
+*.sql
+*.sql.gz
+*.sql.*
+*.dump
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.rar
+*.bz2
+
+# Logs, local secrets, and tool noise.
+*.log
+logs/
+secrets/
+*.secret
+*.token
+*.tmp
+*.bak
+tmp/
+.ngrok2/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp

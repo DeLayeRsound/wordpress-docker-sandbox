@@ -1,0 +1,5 @@
+[mariadb]
+max_allowed_packet=512M
+connect_timeout=60
+net_read_timeout=600
+net_write_timeout=600
